@@ -1,0 +1,6 @@
+[project]
+name = 'json-structure-diff'
+version = '0.1.0'
+description = 'Compare JSON documents and report structural differences with paths.'
+requires-python = '>=3.10'
+authors = [{ name = 'ullnet-rustemi' }]
